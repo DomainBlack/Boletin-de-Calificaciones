@@ -10,6 +10,6 @@
 - **Datos de salida:** Listado detallado en pantalla con cada asignatura registrada, su promedio y estado, además de un resumen general con el promedio global, cantidad de asignaturas aprobadas, en recuperación, reprobadas y la situación general del estudiante.
 
 ## Capturas de ejecución requeridas
-![Captura del Boletín de Calificaciones](Practica/imagenesdeprueba/1.png)
-![Captura del Boletín de Calificaciones](Practica/imagenesdeprueba/2.png)
-![Captura del Boletín de Calificaciones](Practica/imagenesdeprueba/3.png)
+![Captura del Boletín de Calificaciones](Imagenes%20de%20prueba/1.png)
+![Captura del Boletín de Calificaciones](Imagenes%20de%20prueba/2.png)
+![Captura del Boletín de Calificaciones](Imagenes%20de%20prueba/3.png)
