@@ -11,5 +11,5 @@
 
 ## Capturas de ejecución requeridas
 ![Captura del Boletín de Calificaciones](Practica/imagenesdeprueba/1.png)
-![Captura del Boletín de Calificaciones](imagenes de prueba/2.png)
-![Captura del Boletín de Calificaciones](imagenes de prueba/3.png)
+![Captura del Boletín de Calificaciones](Practica/imagenesdeprueba/2.png)
+![Captura del Boletín de Calificaciones](Practica/imagenesdeprueba/3.png)
